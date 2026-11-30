@@ -1487,6 +1487,14 @@
     "title": "Extension",
     "version": "1"
   },
+  "global/fallout-76-world-pets/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/966e7cee-132a-408b-be36-6f3a28098177/3",
+    "scope": "global",
+    "set_id": "fallout-76-world-pets",
+    "title": "Fallout 76: World Pets",
+    "version": "1"
+  },
   "global/fallout-season-2-ghoul/1": {
     "description": "This badge was earned by subscribing or gifting a sub to a Fallout 76 streamer during the launch of Burning Springs and Fallout Season 2!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/815334c4-3123-489b-8854-2af0f4027b00/3",
