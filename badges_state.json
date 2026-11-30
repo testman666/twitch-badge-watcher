@@ -1727,6 +1727,30 @@
     "title": "Gingko Leaf",
     "version": "1"
   },
+  "global/giving/1": {
+    "description": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/9c93e189-9078-42a4-8b76-a36fb964faa2/3",
+    "scope": "global",
+    "set_id": "giving",
+    "title": "Giving",
+    "version": "1"
+  },
+  "global/givinger/1": {
+    "description": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e/3",
+    "scope": "global",
+    "set_id": "givinger",
+    "title": "Giving-er",
+    "version": "1"
+  },
+  "global/givingest/1": {
+    "description": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/2707c6a5-51a4-4a9d-a726-8f53c964e76a/3",
+    "scope": "global",
+    "set_id": "givingest",
+    "title": "Giving-est",
+    "version": "1"
+  },
   "global/glhf-pledge/1": {
     "description": "Signed the GLHF pledge in support for inclusive gaming communities",
     "image": "https://static-cdn.jtvnw.net/badges/v1/3158e758-3cb4-43c5-94b3-7639810451c5/3",
