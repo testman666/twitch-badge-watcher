@@ -1511,6 +1511,22 @@
     "title": "Fallout Season 2 Ghoul",
     "version": "1"
   },
+  "global/festive-gift/1": {
+    "description": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3",
+    "scope": "global",
+    "set_id": "festive-gift",
+    "title": "Festive Gift",
+    "version": "1"
+  },
+  "global/festive-skull/1": {
+    "description": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/65dd8be5-ce43-4edb-b51e-6b2e4894746b/3",
+    "scope": "global",
+    "set_id": "festive-skull",
+    "title": "Festive Skull",
+    "version": "1"
+  },
   "global/final-fantasy-xiv-fan-festival-2026-eu---content-unlock-quest-chat/1": {
     "description": "This badge was earned by watching the Fan Fest 2026 for 60 minutes on /finalfantasyxiv",
     "image": "https://static-cdn.jtvnw.net/badges/v1/df82d637-1c58-4dd9-a439-b2518c5fbf5f/3",
