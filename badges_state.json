@@ -4591,6 +4591,22 @@
     "title": "Witch Hat",
     "version": "1"
   },
+  "global/witcher-holidays-ciri/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt Remastered category",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/6384f1b7-ba6d-4caf-8b00-330182524219/3",
+    "scope": "global",
+    "set_id": "witcher-holidays-ciri",
+    "title": "Witcher Holidays Ciri",
+    "version": "1"
+  },
+  "global/witcher-holidays-geralt/1": {
+    "description": "This badge was earned by watching a streamer in The Witcher 3: Wild Hunt Remastered category for 30 minutes",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/36680bf1-6216-4261-ae66-9b4d1d2a0d4d/3",
+    "scope": "global",
+    "set_id": "witcher-holidays-geralt",
+    "title": "Witcher Holidays Geralt",
+    "version": "1"
+  },
   "global/witchspire-logo/1": {
     "description": "This badge was earned by watching a streamer in the Witchspire category for 60 minutes",
     "image": "https://static-cdn.jtvnw.net/badges/v1/9be56234-70e5-414f-a6a0-78ec9cbb08f7/3",
