@@ -903,6 +903,14 @@
     "title": "Clips Leader 3",
     "version": "3"
   },
+  "global/clixmas/1": {
+    "description": "This badge was earned by watching Clix during Clixmas!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/0ae5be58-e857-48be-bcba-79237374eee1/3",
+    "scope": "global",
+    "set_id": "clixmas",
+    "title": "Clixmas",
+    "version": "1"
+  },
   "global/clover/1": {
     "description": "This badge was earned by watching a streamer in the Payday 3 category for 30 minutes",
     "image": "https://static-cdn.jtvnw.net/badges/v1/1495822f-a2a6-46f7-8e0b-48db278621d9/3",
@@ -3341,6 +3349,14 @@
     "scope": "global",
     "set_id": "sand",
     "title": "SAND",
+    "version": "1"
+  },
+  "global/santa-clix/1": {
+    "description": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/094fe97c-a0ae-4028-b172-4a843c02794b/3",
+    "scope": "global",
+    "set_id": "santa-clix",
+    "title": "Santa Clix",
     "version": "1"
   },
   "global/scampuss/1": {
