@@ -1855,6 +1855,14 @@
     "title": "Gold Pixel Heart",
     "version": "1"
   },
+  "global/gold-recap/1": {
+    "description": "This badge was earned by viewing your 2026 Twitch Recap and watching even more streams. Legendary!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/0256bae9-c609-46e6-ae1e-3ff95e98b63d/3",
+    "scope": "global",
+    "set_id": "gold-recap",
+    "title": "Gold Recap",
+    "version": "1"
+  },
   "global/gold-stamp/1": {
     "description": "This badge was earned by watching a streamer in the Witchspire category for 240 minutes",
     "image": "https://static-cdn.jtvnw.net/badges/v1/94f4c9cb-de1d-44a0-a3fd-5e0b205451c0/3",
@@ -3095,6 +3103,14 @@
     "title": "Purple Pixel Heart - Together For Good '24",
     "version": "1"
   },
+  "global/purple-recap/1": {
+    "description": "This badge was earned by viewing your 2026 Twitch Recap and watching streams.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/dd99dfc1-45c1-4c38-a327-8e2986476b44/3",
+    "scope": "global",
+    "set_id": "purple-recap",
+    "title": "Purple Recap",
+    "version": "1"
+  },
   "global/qsmp2/1": {
     "description": "This badge was earned for watching QSMP during the initial 2026 launch!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/2fa68fb9-fcdd-4795-bfab-f408e10efaef/3",
@@ -3429,6 +3445,14 @@
     "scope": "global",
     "set_id": "silver-chain",
     "title": "Silver Chain",
+    "version": "1"
+  },
+  "global/silver-recap/1": {
+    "description": "This badge was earned by checking out your 2026 Twitch Recap.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/1e7369dc-890d-4ca2-9462-5124c81ff1b3/3",
+    "scope": "global",
+    "set_id": "silver-recap",
+    "title": "Silver Recap",
     "version": "1"
   },
   "global/skulls-10th-anniversary/1": {
