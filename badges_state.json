@@ -1207,6 +1207,14 @@
     "title": "DragonScimmy",
     "version": "1"
   },
+  "global/dragonwilds-prayer-icon/1": {
+    "description": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. ",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/ab888886-d15d-47d5-925a-69255dbc9fb4/3",
+    "scope": "global",
+    "set_id": "dragonwilds-prayer-icon",
+    "title": "Dragonwilds Prayer Icon",
+    "version": "1"
+  },
   "global/dream-beyond/1": {
     "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Dream Con category during Dream Con 2026!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/2cbd5102-928f-4e99-819a-e38511752918/3",
