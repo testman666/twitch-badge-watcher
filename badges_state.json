@@ -3287,6 +3287,14 @@
     "title": "Rustmas 2025",
     "version": "1"
   },
+  "global/rustmas-2026/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/5901a8f4-a868-42db-89ab-4cfde32099c0/3",
+    "scope": "global",
+    "set_id": "rustmas-2026",
+    "title": "Rustmas 2026",
+    "version": "1"
+  },
   "global/sajam-slam-badge/1": {
     "description": "This badge was earned by subscribing in the Street Fighter 6 category during TwitchCon 2025!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/9fd798d6-3d67-4458-a916-9fd5d7286159/3",
