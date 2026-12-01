@@ -175,6 +175,14 @@
     "title": "Anonymous Cheerer",
     "version": "1"
   },
+  "global/apex-sigil/1": {
+    "description": "This badge was earned by watching a streamer in the Apex Legends category for 30 minutes",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/990f5027-ad94-473b-88d9-7c9dd74b8edd/3",
+    "scope": "global",
+    "set_id": "apex-sigil",
+    "title": "Apex Sigil",
+    "version": "1"
+  },
   "global/arc-raiders-launch-2025/1": {
     "description": "This badge was earned by subscribing or gifting a sub to an Arc Raiders streamer during launch!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/d4aa495f-a0e4-4ab4-b3eb-7c2ea573b03f/3",
@@ -2902,6 +2910,14 @@
     "set_id": "power-rangers",
     "title": "Yellow Ranger",
     "version": "6"
+  },
+  "global/predator-icon/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/e9ef330a-86fc-40fc-b171-a0773acb8f6c/3",
+    "scope": "global",
+    "set_id": "predator-icon",
+    "title": "Predator Icon",
+    "version": "1"
   },
   "global/predictions/blue-1": {
     "description": "Predicted Outcome One",
