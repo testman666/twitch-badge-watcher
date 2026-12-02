@@ -3711,6 +3711,14 @@
     "title": "Squirtle",
     "version": "1"
   },
+  "global/st-trina/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/b7fd4adc-12f3-4813-b65d-fb5c22f820a9/3",
+    "scope": "global",
+    "set_id": "st-trina",
+    "title": "St Trina",
+    "version": "1"
+  },
   "global/staff/1": {
     "description": "Twitch Staff",
     "image": "https://static-cdn.jtvnw.net/badges/v1/d97c37bd-a6f5-4c38-8f57-4e4bef88af34/3",
