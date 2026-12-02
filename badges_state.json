@@ -103,6 +103,14 @@
     "title": "ACE COMBAT 8 Nugget",
     "version": "1"
   },
+  "global/ace-combat-8-tasha/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/8f276a6e-7c1a-4563-bab5-9adfdc70d13a/3",
+    "scope": "global",
+    "set_id": "ace-combat-8-tasha",
+    "title": "ACE COMBAT 8 Tasha",
+    "version": "1"
+  },
   "global/admin/1": {
     "description": "Twitch Admin",
     "image": "https://static-cdn.jtvnw.net/badges/v1/9ef7e029-4cdf-4d4d-a0d5-e2b3fb2583fe/3",
