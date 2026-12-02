@@ -1551,6 +1551,14 @@
     "title": "Fallout Season 2 Ghoul",
     "version": "1"
   },
+  "global/fast53/1": {
+    "description": "This badge was earned by watching Ludwig's Fast53 event!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/4a6680d9-aa36-4b90-ae9a-55a696bc4499/3",
+    "scope": "global",
+    "set_id": "fast53",
+    "title": "Fast53",
+    "version": "1"
+  },
   "global/festive-gift/1": {
     "description": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.",
     "image": "https://static-cdn.jtvnw.net/badges/v1/5b63e522-4e0b-4051-bf00-fdeaa7681d0c/3",
