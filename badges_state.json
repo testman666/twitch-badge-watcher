@@ -1367,6 +1367,14 @@
     "title": "Elden Ring Nightreign Clip badge - Wylder",
     "version": "1"
   },
+  "global/empoleon/1": {
+    "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/fd111d6c-715a-4b52-8d83-28a438a7d3d1/3",
+    "scope": "global",
+    "set_id": "empoleon",
+    "title": "Empoleon",
+    "version": "1"
+  },
   "global/enchantedbigboiboxers/1": {
     "description": "Subbed to a streamer and got 2 months of Audible Premium!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/267664ac-261c-48e1-8dc3-dad180eb5146/3",
@@ -1877,6 +1885,14 @@
     "scope": "global",
     "set_id": "golden-iguana",
     "title": "Golden Iguana",
+    "version": "1"
+  },
+  "global/golduck/1": {
+    "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/31e58b42-5431-4244-bc64-a0b0669576d3/3",
+    "scope": "global",
+    "set_id": "golduck",
+    "title": "Golduck",
     "version": "1"
   },
   "global/gone-bananas/1": {
@@ -2615,6 +2631,14 @@
     "title": "MSI 2026",
     "version": "1"
   },
+  "global/munchlax/1": {
+    "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/4163706b-00b8-44ac-8421-e398a5f66f2a/3",
+    "scope": "global",
+    "set_id": "munchlax",
+    "title": "Munchlax",
+    "version": "1"
+  },
   "global/nahobiho/1": {
     "description": "This badge was earned by subscribing to a streamer in the Shin Megami Tensei V: Vengeance category during the 2026 ATLUS celebration!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/adc8a831-4884-471b-9723-aad8bf3e05b8/3",
@@ -2911,6 +2935,14 @@
     "title": "Pi\u00f1ata MVP 50",
     "version": "50"
   },
+  "global/piplup/1": {
+    "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/6e915083-f23b-4cd3-ab99-516e47b7229a/3",
+    "scope": "global",
+    "set_id": "piplup",
+    "title": "Piplup",
+    "version": "1"
+  },
   "global/pogchamps-6-7/1": {
     "description": "This badge celebrating PogChamps 6 7 was earned by subscribing or gifting a sub to a chess streamer!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/60ca34ba-9fb8-40f8-a58d-4e102dd793ad/3",
@@ -3159,12 +3191,28 @@
     "title": "PrincessDonutPink",
     "version": "1"
   },
+  "global/prinplup/1": {
+    "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/0624b98c-a99c-41fa-8335-0d91e73ad104/3",
+    "scope": "global",
+    "set_id": "prinplup",
+    "title": "Prinplup",
+    "version": "1"
+  },
   "global/psychonauts_1/1": {
     "description": "Psychonauts",
     "image": "https://static-cdn.jtvnw.net/badges/v1/a9811799-dce3-475f-8feb-3745ad12b7ea/3",
     "scope": "global",
     "set_id": "psychonauts_1",
     "title": "Psychonauts",
+    "version": "1"
+  },
+  "global/psyduck/1": {
+    "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/062343f5-b042-4347-b4e0-c488050eeecd/3",
+    "scope": "global",
+    "set_id": "psyduck",
+    "title": "Psyduck",
     "version": "1"
   },
   "global/puacl2026-finals-charizard/1": {
@@ -3557,6 +3605,30 @@
     "scope": "global",
     "set_id": "skulls-10th-anniversary",
     "title": "Skulls 10th Anniversary",
+    "version": "1"
+  },
+  "global/slowbro/1": {
+    "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/8fbead8b-3535-47b3-a938-8e49eb738a12/3",
+    "scope": "global",
+    "set_id": "slowbro",
+    "title": "Slowbro",
+    "version": "1"
+  },
+  "global/slowpoke/1": {
+    "description": "This badge was earned during the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/5290dd39-b20b-466f-8bbf-3c5bf5f9e362/3",
+    "scope": "global",
+    "set_id": "slowpoke",
+    "title": "Slowpoke",
+    "version": "1"
+  },
+  "global/snorlax/1": {
+    "description": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pok\u00e9mon Chat Badge Campaign.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/482e3561-7121-4392-be67-c49d496ae670/3",
+    "scope": "global",
+    "set_id": "snorlax",
+    "title": "Snorlax",
     "version": "1"
   },
   "global/social-sharing/1": {
