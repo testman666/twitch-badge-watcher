@@ -2399,6 +2399,14 @@
     "title": "Meccha Chameleon",
     "version": "1"
   },
+  "global/mega-man/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/a26e8324-4b69-47ae-9624-71c6e8d639ee/3",
+    "scope": "global",
+    "set_id": "mega-man",
+    "title": "Mega Man",
+    "version": "1"
+  },
   "global/mel/1": {
     "description": "This badge was earned by subscribing or gifting a sub for a streamer in the Hades II category.",
     "image": "https://static-cdn.jtvnw.net/badges/v1/8a7c1d1d-12bb-40d9-9be8-0a4fdf0d870c/3",
