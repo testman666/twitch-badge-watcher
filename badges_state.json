@@ -119,6 +119,14 @@
     "title": "Admin",
     "version": "1"
   },
+  "global/aion-2/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/e7e38c47-21b8-4d2f-ab02-43ca47fa43c8/3",
+    "scope": "global",
+    "set_id": "aion-2",
+    "title": "Aion 2",
+    "version": "1"
+  },
   "global/alliance/1": {
     "description": "FOR THE ALLIANCE! This badge was unlocked by subscribing or gifting a sub to a streamer during the launch of WoW: Forever.",
     "image": "https://static-cdn.jtvnw.net/badges/v1/59d5bb2e-0d62-4116-a6bc-79cd5afe9246/3",
