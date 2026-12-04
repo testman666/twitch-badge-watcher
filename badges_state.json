@@ -759,6 +759,14 @@
     "title": "Bronze Chain",
     "version": "1"
   },
+  "global/brysko/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/9d82910c-9391-42b5-b60b-de4f243e1c48/3",
+    "scope": "global",
+    "set_id": "brysko",
+    "title": "Brysko",
+    "version": "1"
+  },
   "global/bubsy-4d/1": {
     "description": "This badge was earned by watching Bubsy 4D on launch!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/0652a149-9fc6-4a9b-82c4-31793c0e384a/3",
@@ -1205,6 +1213,22 @@
     "scope": "global",
     "set_id": "ditto",
     "title": "Ditto",
+    "version": "1"
+  },
+  "global/dnd-mimic/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur's Gate!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/f98071e7-39cd-40d0-9379-38af48edcb3b/3",
+    "scope": "global",
+    "set_id": "dnd-mimic",
+    "title": "D&D Mimic",
+    "version": "1"
+  },
+  "global/dnd-red-dragon/1": {
+    "description": "This badge was earned by watching 30 minutes on the /dnd channel during D&D Dungeon Masters: Heroes of Baldur's Gate!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/8efc70c8-63d7-440a-924a-a0dd8324a0e0/3",
+    "scope": "global",
+    "set_id": "dnd-red-dragon",
+    "title": "D&D Red Dragon",
     "version": "1"
   },
   "global/doa6lr-kasumi/1": {
@@ -4973,6 +4997,14 @@
     "scope": "global",
     "set_id": "wsci-2026",
     "title": "WSCI 2026",
+    "version": "1"
+  },
+  "global/xenoflora/1": {
+    "description": "This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/e3e12ac0-d534-4f72-ac3c-b97bf10e075e/3",
+    "scope": "global",
+    "set_id": "xenoflora",
+    "title": "Xenoflora",
     "version": "1"
   },
   "global/yellow-noob/1": {
