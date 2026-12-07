@@ -4311,6 +4311,14 @@
     "title": "The Blood of Dawnwalker Supporter",
     "version": "1"
   },
+  "global/the-cube/1": {
+    "description": "This badge was earned by watching The Game Awards 2026!",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/3e58ff41-b1e5-4019-b87d-10ddf220b9b1/3",
+    "scope": "global",
+    "set_id": "the-cube",
+    "title": "The CUBE",
+    "version": "1"
+  },
   "global/the-deer/1": {
     "description": "This badge was earned by watching Roblox during the Bloxfest Qualifiers.",
     "image": "https://static-cdn.jtvnw.net/badges/v1/5f026869-a186-4f98-bb11-3eb148633d85/3",
