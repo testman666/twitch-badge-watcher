@@ -207,6 +207,22 @@
     "title": "Apex Sigil",
     "version": "1"
   },
+  "global/arc-duck/1": {
+    "description": "This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category ",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/b8bfa57c-71ca-42d8-bad9-67f43285fb93/3",
+    "scope": "global",
+    "set_id": "arc-duck",
+    "title": "ARC Duck",
+    "version": "1"
+  },
+  "global/arc-logo/1": {
+    "description": "This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e/3",
+    "scope": "global",
+    "set_id": "arc-logo",
+    "title": "ARC Logo",
+    "version": "1"
+  },
   "global/arc-raiders-launch-2025/1": {
     "description": "This badge was earned by subscribing or gifting a sub to an Arc Raiders streamer during launch!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/d4aa495f-a0e4-4ab4-b3eb-7c2ea573b03f/3",
