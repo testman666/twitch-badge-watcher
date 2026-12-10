@@ -1463,6 +1463,14 @@
     "title": "Enter The Gungeon",
     "version": "1"
   },
+  "global/epic-gifter-2026/1": {
+    "description": "This badge was earned by reaching Level 1 on a streamer\u2019s Gifting Counter during Bonus Round 2026.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/de5627e4-3d89-4b46-99c0-3109374027be/3",
+    "scope": "global",
+    "set_id": "epic-gifter-2026",
+    "title": "Epic Gifter 2026",
+    "version": "1"
+  },
   "global/eso_1/1": {
     "description": "Elder Scrolls Online",
     "image": "https://static-cdn.jtvnw.net/badges/v1/18647a68-a35f-48d7-bf97-ae5deb6b277d/3",
@@ -4781,6 +4789,14 @@
     "scope": "global",
     "set_id": "ugly-sweater",
     "title": "Ugly Sweater",
+    "version": "1"
+  },
+  "global/ultimate-gifter-2026/1": {
+    "description": "This badge was earned by reaching Level 4 on a streamer\u2019s Gifting Counter during Bonus Round 2026.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/d56e765a-9c0c-47ef-a8aa-fc375fbc1da0/3",
+    "scope": "global",
+    "set_id": "ultimate-gifter-2026",
+    "title": "Ultimate Gifter 2026",
     "version": "1"
   },
   "global/ultra-gifter-2026/1": {
