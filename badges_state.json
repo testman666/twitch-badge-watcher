@@ -4783,6 +4783,14 @@
     "title": "Ugly Sweater",
     "version": "1"
   },
+  "global/ultra-gifter-2026/1": {
+    "description": "This badge was earned by reaching Level 9 on a streamer\u2019s Gifting Counter during Bonus Round 2026.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/dab312e2-783a-4683-831b-59eb15cfe491/3",
+    "scope": "global",
+    "set_id": "ultra-gifter-2026",
+    "title": "Ultra Gifter 2026",
+    "version": "1"
+  },
   "global/ultramarine/1": {
     "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Space Marine 2 category during the anniversary campaign!",
     "image": "https://static-cdn.jtvnw.net/badges/v1/12cb6b16-063b-4fcf-b312-c5c8f01e49ac/3",
