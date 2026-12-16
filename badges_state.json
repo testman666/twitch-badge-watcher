@@ -3311,6 +3311,14 @@
     "title": "Prinplup",
     "version": "1"
   },
+  "global/proto-man/1": {
+    "description": "This badge was earned by watching the 2026 Mega Man Anniversary Stream.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/411a3fc2-565c-47ca-bfd1-a14850e3d737/3",
+    "scope": "global",
+    "set_id": "proto-man",
+    "title": "Proto Man",
+    "version": "1"
+  },
   "global/psychonauts_1/1": {
     "description": "Psychonauts",
     "image": "https://static-cdn.jtvnw.net/badges/v1/a9811799-dce3-475f-8feb-3745ad12b7ea/3",
