@@ -2439,6 +2439,14 @@
     "title": "Marathon Sub Burger",
     "version": "1"
   },
+  "global/marvel-rivals-frogjolnir/1": {
+    "description": "This badge was earned by watching a streamer 120 minutes in the Marvel Rivals category during the Doomsday event.",
+    "image": "https://static-cdn.jtvnw.net/badges/v1/4a958ac7-bf67-4c5a-8353-af82a03a5e70/3",
+    "scope": "global",
+    "set_id": "marvel-rivals-frogjolnir",
+    "title": "Marvel Rivals Frogjolnir",
+    "version": "1"
+  },
   "global/marvels-wolverine/1": {
     "description": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel's Wolverine category during the game launch.",
     "image": "https://static-cdn.jtvnw.net/badges/v1/55090800-82e4-4d31-8b3c-f9feb5e25557/3",
